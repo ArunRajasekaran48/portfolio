@@ -64,6 +64,13 @@ export const MY_WORKS = [
     github: 'https://github.com/ArunRajasekaran48/Truckshare',
   },
   {
+    title: 'QuickDrop',
+    description:
+      'An instant, secure, QR-driven peer-to-peer file-sharing platform that lets users pair devices, create rooms, and transfer files directly over WebRTC without storing them on a server.',
+    technologies: ['React', 'Spring Boot', 'PostgreSQL', 'WebRTC', 'WebSockets'],
+    github: 'https://github.com/ArunRajasekaran48/QuickDrop',
+  },
+  {
     title: 'Inventory Stock Alert Tool',
     description:
       'A smart inventory management system with real-time stock alerts, automated notifications and separate interfaces for users and administrators.',
